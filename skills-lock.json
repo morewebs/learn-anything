@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "html-artifacts": {
+      "commit": "d54982f5da13392481f122b533b4ab9a8b2dc3d9",
+      "computedHash": "e2710e0fd46c197ce4ff8dc6e8d8584c2a0ad10243b929c2daca8ad6c173e5c5",
+      "installMode": "copy",
+      "skillPath": "skills/html-artifacts/SKILL.md",
+      "source": "dogum/html-artifacts",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
